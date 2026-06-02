@@ -125,7 +125,7 @@ function construirLibro() {
         // MODO MÓVIL (EPUB de 1 cara): El texto va solo al frente. Al voltear se va de la pantalla.
         for (let i = 0; i < pageContents.length; i++) {
             leavesData.push({
-                front: `<div class="front paper-page"><div class="content letter-content">${pageContents[i]}</div>${navInstruction}</div>`,
+                front: `<div class="front paper-page"><div class="content letter-content">${pageContents[i]}</div></div>`,
                 back: `<div class="back paper-page"></div>` // Reverso en blanco
             });
         }
@@ -137,7 +137,7 @@ function construirLibro() {
             let backContent = pageContents[i+1] || ''; 
             
             leavesData.push({
-                front: `<div class="front paper-page"><div class="content letter-content">${frontContent}</div>${navInstruction}</div>`,
+                front: `<div class="front paper-page"><div class="content letter-content">${frontContent}</div></div>`,
                 back: `<div class="back paper-page"><div class="content letter-content">${backContent}</div>${navInstruction}</div>`
             });
             i += 2;
@@ -228,6 +228,7 @@ function construirLibro() {
         }
     });
 }
+
 
 
 
